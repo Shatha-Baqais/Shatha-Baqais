@@ -24,6 +24,6 @@ I'm interested in web development and programming, and I use GitHub to keep trac
 - [Shell](https://github.com/Shatha-Baqais/holbertonschool-shell) - Linux shell exercises
 
 ### Contact
-shathabaqis@gmail.com
+shathabaqais@gmail.com
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Shatha-Baqais&show_icons=true&theme=tokyonight&hide_border=true)
